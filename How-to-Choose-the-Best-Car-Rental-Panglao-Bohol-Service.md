@@ -1,4 +1,4 @@
-![# alt](https://miro.medium.com/v2/resize:fit:720/format:webp/1*B8mrbTz3D9AjzQyXrY5-Dg.jpeg)
+![# Car Rental Panglao Bohol](https://miro.medium.com/v2/resize:fit:720/format:webp/1*B8mrbTz3D9AjzQyXrY5-Dg.jpeg)
 
 Traveling around Panglao and the rest of Bohol becomes much easier when you have reliable transportation. Whether you are visiting for beaches, countryside tours, or quiet coastal drives, choosing the right service matters. A good [car rental panglao bohol](https://boholcarrental.com.ph/) option can help you save time, stay flexible, and enjoy your trip with less stress.
 

@@ -1,4 +1,4 @@
-![car rental panglao airport](url)
+![car rental panglao airport](https://aceblogzs.wordpress.com/wp-content/uploads/2026/04/car-rental-panglao-airport.jpg)
 
 Traveling to [Panglao](https://en.wikipedia.org/wiki/Bohol) is an exciting experience, especially for those looking to explore beaches, countryside views, and local culture at their own pace. One of the most practical ways to get around is to arrange transportation as soon as you arrive. Understanding a few essential tips can make your journey smoother and help you avoid common mistakes when planning your trip.
 

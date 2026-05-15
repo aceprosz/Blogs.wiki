@@ -20,6 +20,8 @@ The weighing ceremony was the ultimate test of character. If the heart was as li
 
 While Anubis operated the scales, Thoth, the god of wisdom and writing, stood nearby to record the results. This divine documentation ensured that the process was transparent and indisputable. The presence of multiple deities highlighted the importance the Egyptians placed on a fair trial. There was no room for status or wealth to influence the outcome; in the eyes of the gods, the heart of a laborer and the heart of a high official were judged by the exact same standard of truth. This democratic approach to divinity is a recurring theme within the myths of Ancient Egypt, emphasizing that character is the only currency that matters in the end.
 
+![Anubis, the Egyptian jackal-headed god, standing in a torch-lit temple corridor with carved hieroglyphs, holding a staff, while priests walk behind him.](https://aceblogzs.wordpress.com/wp-content/uploads/2026/05/image-11.png)
+
 ## The Legacy of Moral Accountability
 
 The story of Anubis and the scales serves as a timeless reminder of the power of personal accountability. It framed the afterlife not as a place of random punishment, but as a reflection of one’s earthly choices. By visualizing the heart as something that could be weighed, the ancient Egyptians made the abstract concept of "conscience" something tangible and significant. This belief system fostered a culture that celebrated life and sought to preserve the natural order of the world through daily acts of integrity.

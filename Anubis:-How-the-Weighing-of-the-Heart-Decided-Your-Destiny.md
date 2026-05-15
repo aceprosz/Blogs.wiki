@@ -10,6 +10,8 @@ Before a soul reached the Hall of Truth, it had to navigate a treacherous path t
 
 Upon arrival at the Hall of Two Truths, the deceased stood before a grand scale. The atmosphere was one of solemnity and divine order, known as Ma’at. Ma’at was both a goddess and a concept representing truth, balance, and cosmic law. In this sacred space, the heart of the individual—believed to be the seat of intelligence and memory—was placed on one side of the scale. On the opposite side sat the Feather of Truth, the symbol of Ma’at. This process was the culmination of the many Myths of Ancient Egypt that taught citizens how to live virtuously and harmoniously with their neighbors.
 
+![Ancient Egyptian ceremony at a stone temple, with priests in white linen robes carrying offerings and the Ark of the Covenant up wide steps, surrounded by carved walls and statues at sunset.](https://aceblogzs.wordpress.com/wp-content/uploads/2026/05/ceremony-of-egypt.png)
+
 ## The Weight of a Life Lived Well
 
 The weighing ceremony was the ultimate test of character. If the heart was as light as the feather, it indicated that the person had lived a life free of heavy burdens like greed, cruelty, or deceit. A balanced scale meant the soul was "true of voice" and worthy of entering the Field of Reeds, a lush paradise that mirrored the best parts of life on the Nile. This focus on the "weight" of one’s actions encouraged a society built on mutual respect and ethical conduct. It suggested that every small act of kindness contributed to the lightness of the spirit, making the afterlife an attainable goal for anyone who chose the path of goodness.
